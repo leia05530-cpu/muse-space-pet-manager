@@ -1,0 +1,8 @@
+{
+  "description": "宠物疫苗驱虫就医粮食用量日记",
+  "entry": "client/dist/index.html",
+  "name": "宠物管家",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "pet-manager"
+}

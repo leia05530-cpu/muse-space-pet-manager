@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "宠物管家",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "宠物健康",
+    "疫苗提醒",
+    "驱虫",
+    "宠物日记"
+  ],
+  "summary": "疫苗驱虫到期提醒、粮食用量与宠物日记",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
